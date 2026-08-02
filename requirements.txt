@@ -1,0 +1,5 @@
+opencv-python
+numpy
+psutil
+pytest
+pywin32
